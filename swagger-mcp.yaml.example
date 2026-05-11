@@ -1,0 +1,13 @@
+# swagger-mcp configuration file
+# Run: swagger-mcp  (reads this file automatically)
+# Or:  swagger-mcp --config /path/to/other-config.yaml
+
+addr: ":8888"
+
+specs:
+  - name: manga
+    path: ./swagger.json
+  - name: petstore
+    path: ./internal/loader/testdata/petstore2.yaml
+  - name: petstore3
+    path: ./internal/loader/testdata/petstore3.yaml
